@@ -1,0 +1,9 @@
+project: savantenvs/blocknet
+target: service-deserialize
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/service-deserialize/testsuite
+cmds:
+  - cmd: /mayhem/service_deserialize
+    libfuzzer: true
+    timeout: 10

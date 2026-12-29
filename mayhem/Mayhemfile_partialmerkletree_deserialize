@@ -1,0 +1,9 @@
+project: savantenvs/blocknet
+target: partialmerkletree-deserialize
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/partialmerkletree-deserialize/testsuite
+cmds:
+  - cmd: /mayhem/partialmerkletree_deserialize
+    libfuzzer: true
+    timeout: 10

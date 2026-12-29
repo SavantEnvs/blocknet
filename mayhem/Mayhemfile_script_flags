@@ -1,0 +1,9 @@
+project: savantenvs/blocknet
+target: script-flags
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/script-flags/testsuite
+cmds:
+  - cmd: /mayhem/script_flags
+    libfuzzer: true
+    timeout: 10

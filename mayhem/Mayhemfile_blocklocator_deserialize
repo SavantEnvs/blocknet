@@ -1,0 +1,9 @@
+project: savantenvs/blocknet
+target: blocklocator-deserialize
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/blocklocator-deserialize/testsuite
+cmds:
+  - cmd: /mayhem/blocklocator_deserialize
+    libfuzzer: true
+    timeout: 10

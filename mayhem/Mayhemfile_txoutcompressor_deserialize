@@ -1,0 +1,9 @@
+project: savantenvs/blocknet
+target: txoutcompressor-deserialize
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/txoutcompressor-deserialize/testsuite
+cmds:
+  - cmd: /mayhem/txoutcompressor_deserialize
+    libfuzzer: true
+    timeout: 10

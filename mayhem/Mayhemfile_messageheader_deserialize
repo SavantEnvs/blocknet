@@ -1,0 +1,9 @@
+project: savantenvs/blocknet
+target: messageheader-deserialize
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/messageheader-deserialize/testsuite
+cmds:
+  - cmd: /mayhem/messageheader_deserialize
+    libfuzzer: true
+    timeout: 10

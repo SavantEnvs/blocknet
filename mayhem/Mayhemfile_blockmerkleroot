@@ -1,0 +1,9 @@
+project: savantenvs/blocknet
+target: blockmerkleroot
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/blockmerkleroot/testsuite
+cmds:
+  - cmd: /mayhem/blockmerkleroot
+    libfuzzer: true
+    timeout: 10

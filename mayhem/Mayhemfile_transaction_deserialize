@@ -1,0 +1,9 @@
+project: savantenvs/blocknet
+target: transaction-deserialize
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/transaction-deserialize/testsuite
+cmds:
+  - cmd: /mayhem/transaction_deserialize
+    libfuzzer: true
+    timeout: 10

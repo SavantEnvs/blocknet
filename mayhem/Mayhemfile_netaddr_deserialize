@@ -1,0 +1,9 @@
+project: savantenvs/blocknet
+target: netaddr-deserialize
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/netaddr-deserialize/testsuite
+cmds:
+  - cmd: /mayhem/netaddr_deserialize
+    libfuzzer: true
+    timeout: 10

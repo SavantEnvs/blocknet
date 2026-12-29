@@ -1,0 +1,9 @@
+project: savantenvs/blocknet
+target: merkleblock-deserialize
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/merkleblock-deserialize/testsuite
+cmds:
+  - cmd: /mayhem/merkleblock_deserialize
+    libfuzzer: true
+    timeout: 10

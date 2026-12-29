@@ -1,0 +1,9 @@
+project: savantenvs/blocknet
+target: txundo-deserialize
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/txundo-deserialize/testsuite
+cmds:
+  - cmd: /mayhem/txundo_deserialize
+    libfuzzer: true
+    timeout: 10

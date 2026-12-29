@@ -1,0 +1,9 @@
+project: savantenvs/blocknet
+target: addrman-deserialize
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/addrman-deserialize/testsuite
+cmds:
+  - cmd: /mayhem/addrman_deserialize
+    libfuzzer: true
+    timeout: 10

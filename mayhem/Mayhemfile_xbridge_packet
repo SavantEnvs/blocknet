@@ -1,0 +1,9 @@
+project: savantenvs/blocknet
+target: xbridge-packet
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/xbridge-packet/testsuite
+cmds:
+  - cmd: /mayhem/xbridge_packet
+    libfuzzer: true
+    timeout: 10

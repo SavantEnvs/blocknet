@@ -1,0 +1,6 @@
+Harness: mayhem/fuzz_extra.cpp built with -DVOTE_DESERIALIZE=1 (same code path as `ds >> vote`).
+Bug: Unserialize_impl(std::array<unsigned char,N>) in src/serialize.h:802-812 loops `while (i < N)` adding
+`blk = min(nSize - i, ...)`. A compact size < N (e.g. 0) makes blk 0 forever (hang); a size > N reads past the
+12-byte array (gov::Vote::vinhash, VinHash = std::array<unsigned char,12>, governance.h:131) -> memory corruption.
+hang-vinhash-size0 is the smallest hanging input; valid-vote parses cleanly.
+Any mutation of the vinhash length byte hangs or crashes, so the target cannot run (docs/rules/common.md).

@@ -1,0 +1,9 @@
+project: savantenvs/blocknet
+target: bloomfilter-deserialize
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/bloomfilter-deserialize/testsuite
+cmds:
+  - cmd: /mayhem/bloomfilter_deserialize
+    libfuzzer: true
+    timeout: 10
